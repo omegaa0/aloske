@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seni Seviyorum 💕</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="hearts-container" id="heartsContainer"></div>
+    
+    <!-- Main Content -->
+    <div class="container">
+        <!-- Love Letter Section -->
+        <div class="love-letter" id="loveLetter">
+            <div class="envelope" id="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-body">
+                    <span class="envelope-heart">💌</span>
+                    <p class="envelope-text">Tıkla ve aç</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Message Content (Hidden Initially) -->
+        <div class="message-content hidden" id="messageContent">
+            <div class="sparkles"></div>
+            
+            <h1 class="title">
+                <span class="heart-icon">💕</span>
+                Canım Benim
+                <span class="heart-icon">💕</span>
+            </h1>
+            
+            <div class="message-box">
+                <p class="message">
+                    Biliyorum bazen hata yapıyorum ve seni üzüyorum. 
+                    Ama şunu bil ki, sen benim için dünyadaki en özel insansın.
+                </p>
+                <p class="message delay-1">
+                    Sensiz geçen her an, yıldızsız bir gece gibi karanlık. 
+                    Gülüşün olmadan güneş bile doğmuyor sanki...
+                </p>
+                <p class="message delay-2">
+                    Lütfen beni affet. Sözlerimi, hatalarımı değil, 
+                    sana olan sonsuz sevgimi hatırla.
+                </p>
+            </div>
+
+            <div class="heart-animation">
+                <div class="big-heart">
+                    <span>❤️</span>
+                </div>
+            </div>
+
+            <div class="promise-section">
+                <h2 class="promise-title">Sana Söz Veriyorum</h2>
+                <ul class="promise-list">
+                    <li><span class="promise-icon">🌹</span> Seni her gün daha çok seveceğim</li>
+                    <li><span class="promise-icon">🌙</span> Her zaman yanında olacağım</li>
+                    <li><span class="promise-icon">⭐</span> Gülüşünü koruyacağım</li>
+                    <li><span class="promise-icon">🦋</span> Seni asla yalnız bırakmayacağım</li>
+                </ul>
+            </div>
+
+            <div class="button-section">
+                <button class="forgive-btn" id="forgiveBtn">
+                    <span class="btn-text">Beni Affediyor musun?</span>
+                    <span class="btn-hearts">💕</span>
+                </button>
+            </div>
+
+            <div class="footer-hearts">
+                <span>💗</span><span>💖</span><span>💝</span><span>💘</span><span>💗</span>
+            </div>
+        </div>
+
+        <!-- Celebration Section (Hidden) -->
+        <div class="celebration hidden" id="celebration">
+            <div class="confetti-container" id="confettiContainer"></div>
+            <div class="celebration-content">
+                <h1 class="celebration-title">YAŞASIN! 🎉</h1>
+                <div class="celebration-heart">💕</div>
+                <p class="celebration-text">
+                    Seni çok seviyorum!<br>
+                    Bir daha asla küsmeyeceğiz!
+                </p>
+                <div class="celebration-emojis">
+                    <span>🥰</span><span>😘</span><span>💕</span><span>❤️</span><span>🥰</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
